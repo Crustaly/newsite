@@ -2,9 +2,9 @@ import { ExternalLink, Mail } from 'lucide-react'
 import { featuredSpeakingAppearances, links } from '../data/siteData'
 
 const speakingHeroImages = [
-  '/images/gallery/speakingintel.png',
-  '/images/gallery/IMG_1542.jpeg',
-  '/images/gallery/image_720.png',
+  { src: '/images/speaking/openai.webp', alt: 'Presenting Audemy at OpenAI headquarters' },
+  { src: '/images/speaking/tsc-winston-scott.webp', alt: 'With astronaut Winston Scott at Tallahassee State College' },
+  { src: '/images/speaking/tsc-keynote.webp', alt: 'Giving the AI Innovations Summit keynote' },
 ]
 
 const Speaking = () => {
@@ -23,9 +23,9 @@ const Speaking = () => {
         <div className="speaking-photo-strip">
           {speakingHeroImages.map((image, index) => (
             <img
-              key={image}
-              src={image}
-              alt=""
+              key={image.src}
+              src={image.src}
+              alt={image.alt}
               loading={index === 0 ? 'eager' : 'lazy'}
               decoding="async"
               fetchPriority={index === 0 ? 'high' : undefined}
@@ -46,7 +46,7 @@ const Speaking = () => {
         <div className="speaking-card-grid">
           {featuredSpeakingAppearances.map((appearance) => (
             <a className="speaking-appearance-card" href={appearance.link} target="_blank" rel="noreferrer" key={appearance.title}>
-              <img src={appearance.image} alt="" loading="lazy" decoding="async" />
+              <img src={appearance.image} alt={appearance.alt || ''} loading="lazy" decoding="async" />
               <div>
                 <span>{appearance.year}</span>
                 <h3>{appearance.title}</h3>

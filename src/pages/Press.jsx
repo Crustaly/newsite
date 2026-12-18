@@ -115,7 +115,7 @@ const Press = () => {
             <article className="featured-press-card" key={`${item.publisher}-${item.title}`}>
               <ImageCard
                 src={item.image}
-                alt={`${item.publisher} article image`}
+                alt={item.alt || ''}
                 loading={index < 2 ? 'eager' : 'lazy'}
                 fetchPriority={index === 0 ? 'high' : undefined}
               />
