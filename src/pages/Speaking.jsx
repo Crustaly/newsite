@@ -4,7 +4,7 @@ import { featuredSpeakingAppearances, links } from '../data/siteData'
 const speakingHeroImages = [
   { src: '/images/speaking/openai.webp', alt: 'Presenting Audemy at OpenAI headquarters' },
   { src: '/images/speaking/tsc-winston-scott.webp', alt: 'With astronaut Winston Scott at Tallahassee State College' },
-  { src: '/images/speaking/tsc-keynote.webp', alt: 'Giving the AI Innovations Summit keynote' },
+  { src: '/images/speaking/penn-stage.webp', alt: 'Onstage at An Evening with Penn in Philadelphia' },
 ]
 
 const Speaking = () => {
