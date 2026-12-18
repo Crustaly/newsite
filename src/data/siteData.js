@@ -213,6 +213,13 @@ export const featuredPress = [
     url: 'https://www.forbes.com/profile/crystal-yang/',
   },
   {
+    publisher: 'Wharton Magazine',
+    title: 'A Visionary Startup',
+    image: 'https://ekb6dgzykgb.exactdn.com/wp-content/uploads/2026/10/Audemy-startup.jpg?strip=all',
+    url: 'https://magazine.wharton.upenn.edu/issues/fall-winter-2026/a-visionary-startup/',
+    alt: 'Illustration of Crystal surrounded by technology',
+  },
+  {
     title: 'Katy Student Creates Gaming Platform for Blind Players',
     publisher: 'Fox News',
     image: '/images/press/crystal yang fox.png',
@@ -223,6 +230,12 @@ export const featuredPress = [
     publisher: 'NPR',
     image: '/images/press/crystal yang npr.png',
     url: 'https://www.houstonpublicmedia.org/articles/shows/hello-houston/2025/06/10/523583/hello-houston-june-10-2025/',
+  },
+  {
+    publisher: 'The White House',
+    title: 'Major Organizations Commit to Supporting AI Education',
+    image: 'https://audemy.org/assets/images/impact/white-house-resized-icon.png',
+    url: 'https://www.whitehouse.gov/releases/2025/09/major-organizations-commit-to-supporting-ai-education/#:~:text=One%20example%20is%20high%20school%20winner%20Crystal%20Yang',
   },
   {
     title: 'Meet the Forbes 30 Under 30 Teen Making Learning More Accessible',
@@ -255,16 +268,10 @@ export const featuredPress = [
     url: 'https://www.youtube.com/watch?v=7y_vTaRb6Mc&t=2382s',
   },
   {
-    publisher: 'Wharton Magazine',
-    title: 'A Visionary Startup',
-    image: 'https://ekb6dgzykgb.exactdn.com/wp-content/uploads/2026/10/Audemy-startup.jpg?strip=all',
-    url: 'https://magazine.wharton.upenn.edu/issues/fall-winter-2026/a-visionary-startup/',
-    alt: 'Illustration of Crystal surrounded by technology',
-  },
-  {
     publisher: '34th Street Magazine',
     title: 'This Forbes 30 Under 30 Freshman Is Revolutionizing the Gaming World',
-    image: 'https://snworksceo.imgix.net/dpn-34s/9376fcaf-491d-47dc-a738-16ce3a3a786e.sized-1000x1000.jpg?w=1000',
+    image: '/images/press/34th-street-feature.webp',
+    alt: '34th Street headline and byline above its portrait of Crystal',
     url: 'https://www.34st.com/article/2026/03/ego-crystal-yang-audemy-inclusive-management-and-technology-freshman-blind',
   },
   {
@@ -277,9 +284,9 @@ export const featuredPress = [
   {
     publisher: 'The Wharton School',
     title: 'OpenAI and ChatGPT Honor Wharton Undergrad AI Leaders',
-    image: 'https://dca.wharton.upenn.edu/wp-content/uploads/2026/05/ChatGPT-Futures-Class-of-2026-Crystal-Yang-929x929.jpg',
+    image: '/images/press/wharton-ai-feature.webp',
     url: 'https://oid.wharton.upenn.edu/story/openai-and-chatgpt-honor-wharton-undergrad-ai-leaders/',
-    alt: 'Crystal’s ChatGPT Futures portrait',
+    alt: 'Wharton Stories headline over a group photo of the ChatGPT Futures honorees',
   },
   {
     publisher: 'Tech & Learning',
@@ -335,6 +342,18 @@ export const featuredPress = [
     title: 'Crystal Yang Brings Audio Games to Blind Students',
     image: '/images/press/crystal yang ysa.png',
     url: 'https://ysa.org/crystalyang/',
+  },
+  {
+    publisher: 'Devdiscourse',
+    title: 'AI-Powered Audio Learning Boosts Accessibility for Visually Impaired Students',
+    image: 'https://audemy.org/assets/images/impact/Devdiscourse.png',
+    url: 'https://www.devdiscourse.com/article/education/3358683-ai-powered-audio-learning-boosts-accessibility-for-visually-impaired-students',
+  },
+  {
+    publisher: 'Yahoo News',
+    title: 'Katy ISD Student Develops Online Tool to Help Blind Students',
+    image: 'https://audemy.org/assets/images/impact/yahoo-news.png',
+    url: 'https://www.yahoo.com/news/katy-isd-student-develops-online-223852490.html',
   },
 ]
 
@@ -436,7 +455,7 @@ export const researchPublicationGroups = [
         title: 'Stanford SCALE',
         type: 'Research Feature',
         description: 'Feature highlighting Crystal\'s accessible education work in the Stanford SCALE AI repository.',
-        url: 'https://scale.stanford.edu/genai/repository/al-accessible-education-personalized-audio-based-learning-blind-students',
+        url: 'https://scale.stanford.edu/ai/repository/ai-accessible-education-personalized-audio-based-learning-blind-students',
       },
       {
         title: 'Google Scholar',
@@ -464,6 +483,36 @@ export const interviewProfileLinks = [
 ]
 
 export const extraPressLinks = [
+  {
+    source: 'Disability News Digest',
+    description: 'Roundup featuring Audemy’s work with blind and visually impaired students.',
+    tag: 'Newsletter',
+    url: 'https://disabilitynewsdigest.substack.com/p/the-last-leg-promotes-disability#:~:text=Championing%20Accessibility%20in',
+  },
+  {
+    source: 'ISTE',
+    description: 'Intel’s ISTELive session on how students and developers are shaping the future of gaming.',
+    tag: 'Conference Program',
+    url: 'https://conference.iste.org/2025/program/search/detail_session.php?id=118237270',
+  },
+  {
+    source: 'Houston Community College',
+    description: 'Announcement for the 2025 National Conference on Artificial Intelligence.',
+    tag: 'Conference Announcement',
+    url: 'https://www.hccs.edu/about-hcc/news/articles/hcc-to-host-2025-national-conference-on-artificial-intelligence-in-april.html',
+  },
+  {
+    source: 'WIT Media',
+    description: 'Crystal on measuring progress when building a project.',
+    tag: 'Interview Clip',
+    url: 'https://www.instagram.com/reel/DMO34LeONU5/',
+  },
+  {
+    source: 'Houston Public Media',
+    description: 'The Commuter Cut of the June 10 Hello Houston broadcast.',
+    tag: 'Radio',
+    url: 'https://www.houstonpublicmedia.org/articles/shows/hello-houston/2025/06/10/523586/hello-houston-the-commuter-cut-june-10-2025/',
+  },
   {
     source: 'Wharton Stories',
     description: 'Wharton’s introduction to my essay on building Audemy.',
